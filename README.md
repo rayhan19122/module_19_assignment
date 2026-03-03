@@ -1,16 +1,16 @@
 # module_19_assignment
+API Integration with TODO App. 
 
-A new Flutter project.
+---
 
-## Getting Started
+## 📸 App Preview
 
-This project is a starting point for a Flutter application.
+<p align="center">
+  <img src="https://github.com/rayhan19122/module_19_assignment/blob/5bc44e203f8a24431431184f08360157cb034c6f/fetch.png" width="250" alt="Read Notes">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/rayhan19122/module_19_assignment/blob/5bc44e203f8a24431431184f08360157cb034c6f/create.png" width="250" alt="Add Note">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/rayhan19122/module_19_assignment/blob/5bc44e203f8a24431431184f08360157cb034c6f/update.png" width="250" alt="Edit Note">
+</p>
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
